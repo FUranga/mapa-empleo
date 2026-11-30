@@ -1,5 +1,21 @@
 [
   {
+    "id": "cd0783aa864f9f09",
+    "title": "El 72% de los trabajadores argentinos no gana lo suficiente para cubrir la Canasta Básica Total",
+    "medio": "La Gaceta",
+    "lugar": "Tucuman",
+    "provincia": "Tucuman",
+    "departamento": null,
+    "sector": null,
+    "topic": "despidos",
+    "snippet": "Un informe de la UBA advirtió que siete de cada diez personas ocupadas perciben ingresos inferiores a los necesarios para mantener a una familia tipo. La precarización laboral, la pérdida de empleos registrados y el avance del cuentapropismo explican el deterioro.",
+    "url": "https://www.lagaceta.com.ar/nota/1164853/economia/72porciento-trabajadores-argentinos-no-gana-lo-suficiente-para-cubrir-canasta-basica-total.html",
+    "date": "2026-11-29T16:50:00+00:00",
+    "scraped_at": "2026-11-30T01:40:11.564599+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "14d1adc7d19343f3",
     "title": "Murió de un paro cardíaco un trabajador que había sido despedido horas antes de Gentec-Plantium en Villa Constitución",
     "medio": "El Ciudadano",
@@ -12,6 +28,22 @@
     "url": "https://elciudadanoweb.com/murio-de-un-paro-cardiaco-un-trabajador-que-habia-sido-despedido-horas-antes-de-gentec-plantium-en-villa-constitucion/",
     "date": "2026-11-29T14:04:48+00:00",
     "scraped_at": "2026-11-29T18:34:20.832893+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "ec5338748b3b993f",
+    "title": "La mayor quiebra bancaria en Estados Unidos en dos años: ¿puede afectar a la economía argentina?",
+    "medio": "Flipr.news",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": "Finanzas",
+    "topic": "cierres",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOVHM1RGptVG04eU83WGMxRWdIN2padXZSTHZlRFdwLWhDMElsX2haMDBKQ2Z0WlhFVmRiRjluU0Q1YTFjTzJ0SDdEMGIyV3pnNDZBcldBNUNlelhZZVVYUHJYMnlHeGJLMUZrVElYeDF1ckZUaWR2TWJNOV9WX2NRVTIzemtNalZyN3R4bzh3SmZabk5sT2NHNGRNYjYwX0dUay1tLU82UzVtcENKV2UxVEFCbzU4VzNrZENWWlloVk5abGVxa1VvRmcwTUVNcTE4Qk94ZXJIYU54enZnYzZITHNORDN2UQ?oc=5",
+    "date": "2026-11-29T12:47:32+00:00",
+    "scraped_at": "2026-11-30T01:40:15.463890+00:00",
     "status": "pendiente",
     "status_at": null
   },
