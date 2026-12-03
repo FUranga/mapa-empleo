@@ -1,5 +1,37 @@
 [
   {
+    "id": "4e405452c66e9727",
+    "title": "Paro confirmado: la CGT anunció un cese de actividades de 4 horas el 21 de diciembre",
+    "medio": "El Cronista",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "La CGT confirmó la fecha del nuevo paro: será de 4 horas el 21 de diciembre.",
+    "url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
+    "date": "2026-12-03T20:02:57+00:00",
+    "scraped_at": "2026-12-03T20:19:59.034295+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "0d5361a56c730e89",
+    "title": "Orden judicial: se aprobó la venta de activos por más de US$9,5 millones de una algodonera en quiebra",
+    "medio": "La Nacion",
+    "lugar": "Buenos Aires",
+    "provincia": "Buenos Aires",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Las desmotadoras de Santiago del Estero y Chaco de Algodonera Avellaneda quedaron en manos de Algoservicios SA, que se comprometió a mantener 39 puestos de trabajo; buscan abrir una nueva licitación por la hilandería de Reconquista",
+    "url": "https://www.lanacion.com.ar/economia/orden-judicial-se-aprobo-la-venta-de-activos-por-mas-de-us95-millones-de-una-algodonera-en-quiebra-nid03122026/",
+    "date": "2026-12-03T17:41:37+00:00",
+    "scraped_at": "2026-12-03T20:19:55.528923+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "1d96b4a912b434e2",
     "title": "Textiles: récord de importaciones y despidos en una de cada cinco empresas argentinas",
     "medio": "Catamarca Actual",
