@@ -1,5 +1,21 @@
 [
   {
+    "id": "ff03775bffe47983",
+    "title": "La inteligencia artificial avanza en los bancos y crece la preocupación por la pérdida de empleos",
+    "medio": "La Gaceta",
+    "lugar": "Tucuman",
+    "provincia": "Tucuman",
+    "departamento": null,
+    "sector": "Finanzas",
+    "topic": "despidos",
+    "snippet": "Varias entidades profundizan la automatización de sus operaciones y reemplazan tareas administrativas por sistemas tecnológicos. En los últimos tres años se perdieron alrededor de 5.000 puestos de trabajo en el sector bancario.",
+    "url": "https://www.lagaceta.com.ar/nota/1165853/sociedad/inteligencia-artificial-avanza-bancos-crece-preocupacion-perdida-empleos.html",
+    "date": "2026-12-06T14:31:00+00:00",
+    "scraped_at": "2026-12-06T18:35:44.575842+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "15f9d4b137d1ff79",
     "title": "Celulosa Argentina pide quiebra: $13.600 M en deuda y 400 empleos en riesgo",
     "medio": "Mundo Empresarial AR",
