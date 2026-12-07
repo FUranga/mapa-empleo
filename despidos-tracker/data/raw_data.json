@@ -1,5 +1,21 @@
 [
   {
+    "id": "a3f96c6eb4063ea7",
+    "title": "Compañeros transportistas despidieron al hombre de Las Varillas que murió en Santiago del Estero",
+    "medio": "El Periodico (San Francisco)",
+    "lugar": "Cordoba",
+    "provincia": "Cordoba",
+    "departamento": "San Justo",
+    "sector": "Transporte",
+    "topic": "despidos",
+    "snippet": "Javier Caón viajaba desde Salta hacia Las Varillas para visitar a su madre. El choque fue sobre la ruta nacional 157, cerca de Frías.",
+    "url": "https://el-periodico.com.ar/policiales/companeros-transportistas-despidieron-al-hombre-de-las-varillas-que-murio-en-santiago-del-estero_a6b15b8b058949100e695f9a8",
+    "date": "2026-12-06T19:36:19+00:00",
+    "scraped_at": "2026-12-07T01:30:45.399089+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "ff03775bffe47983",
     "title": "La inteligencia artificial avanza en los bancos y crece la preocupación por la pérdida de empleos",
     "medio": "La Gaceta",
