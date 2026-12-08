@@ -35,8 +35,8 @@ EMP_PATH    = 'data.json'
 EMP_PATH_E  = 'empresas.json'
 
 # Archivos OEDE que se suben a mano al repo (el gobierno bloquea la descarga desde Actions)
-DEPT_CSV    = 'departamento_series_empleo_y_salarios_mensual_sector_1.csv'
-DEPT_XLSX   = 'departamento_serie_empleo_remuneraciones_3.xlsx'
+DEPT_CSV    = 'departamento_series_empleo_y_salarios_mensual_sector_2.csv'
+DEPT_XLSX   = 'departamento_serie_empleo_remuneraciones_4.xlsx'
 PROV_TRIM   = 'provinciales_serie_empleo_trimestral_2dig_7.xlsx'
 
 # ── Logging ───────────────────────────────────────────────────────
@@ -246,18 +246,30 @@ def main():
         oede_sig = f'{url_nac or ""}|{local_sig}'
         prev_local_sig = (log.get('oede_signature') or '').split('|', 1)[-1]
 
-        # Verificar CSV departamental (URL estable)
-        url_dept_oede = 'https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_1.csv'
-        mod_dept = get_last_modified(url_dept_oede)
+        # Departamentales: el OEDE a veces publica con otro nombre (_1 → _2) y deja el
+        # viejo online, así que hay que leer los nombres actuales de la página.
+        url_dept_csv  = find_url(PAGE_DEPT, r'(/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_\d+\.csv)')
+        url_dept_xlsx = find_url(PAGE_DEPT, r'(/sites/default/files/departamento_serie_empleo_remuneraciones_\d+\.xlsx)')
+        dept_names = [u.rsplit('/', 1)[-1] for u in (url_dept_csv, url_dept_xlsx) if u]
+        renamed = [n for n in dept_names if n not in (DEPT_CSV, DEPT_XLSX)]
+        mod_dept = get_last_modified(url_dept_csv) if url_dept_csv else None
         dept_sig = mod_dept or ''
-        if dept_sig and dept_sig != log.get('dept_signature'):
+        updated_dept = False
+        if renamed:
+            print(f'  📬 El OEDE renombró los departamentales: {", ".join(renamed)} (el script usa {DEPT_CSV}, {DEPT_XLSX})')
+            renamed_str = ', '.join(renamed)
+            if log.get('dept_renamed_to') != renamed_str:
+                log['dept_renamed_to'] = renamed_str
+                log['dept_last_detected'] = today
+                log['dept_needs_manual_update'] = True
+                updated_dept = True
+        elif dept_sig and dept_sig != log.get('dept_signature'):
             print(f'  📬 CSV departamental actualizado — avisando por mail')
             log['dept_signature'] = dept_sig
             log['dept_last_detected'] = today
             log['dept_needs_manual_update'] = True
             updated_dept = True
         else:
-            updated_dept = False
             print(f'  Sin cambios en departamental (última detección: {log.get("dept_last_detected", "nunca")})')
 
         # Trimestral provincial: detectar cambio de nombre (_6 → _7) o actualización en el lugar
@@ -307,6 +319,7 @@ def main():
                 if len(prev) == 3:
                     if cur[0] != prev[0]:
                         log['dept_needs_manual_update'] = False
+                        log.pop('dept_renamed_to', None)
                     if cur[2] != prev[2]:
                         log['prov_needs_manual_update'] = False
                         log.pop('prov_renamed_to', None)

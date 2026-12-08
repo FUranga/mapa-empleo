@@ -15,8 +15,8 @@ mapa-empleo/
 ├── log.json                           # Firmas y fechas de última actualización
 ├── provincias.geojson                 # Geometrías provinciales (estático)
 ├── departamentos.geojson              # Geometrías departamentales (estático)
-├── departamento_series_empleo_y_salarios_mensual_sector_1.csv   # CSV sectores por departamento
-├── departamento_serie_empleo_remuneraciones_3.xlsx              # XLSX totales por departamento
+├── departamento_series_empleo_y_salarios_mensual_sector_2.csv   # CSV sectores por departamento
+├── departamento_serie_empleo_remuneraciones_4.xlsx              # XLSX totales por departamento
 ├── provinciales_serie_empleo_trimestral_2dig_7.xlsx             # XLSX sectores provinciales trimestrales
 ├── scripts/
 │   ├── actualizar.py                  # Script principal del workflow
@@ -70,7 +70,7 @@ Una hoja por provincia/región con sectores a 2 dígitos CIIU y subramas. Incluy
 **Nota:** es trimestral — los gráficos de GBA/Resto muestran puntos trimestrales, no mensuales.
 
 #### 3. XLSX totales departamentales OEDE
-**Archivo en repo:** `departamento_serie_empleo_remuneraciones_3.xlsx`  
+**Archivo en repo:** `departamento_serie_empleo_remuneraciones_4.xlsx`  
 **Fuente original:** `https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales`
 
 12 hojas (T1-T6 empleo, T7-T12 remuneraciones), una por región, con totales de empleo por departamento en puestos reales (no en miles).
@@ -80,7 +80,7 @@ Una hoja por provincia/región con sectores a 2 dígitos CIIU y subramas. Incluy
 - Total de GBA y Resto de PBA (sumando departamentos correspondientes)
 
 #### 4. CSV sectores departamentales OEDE
-**Archivo en repo:** `departamento_series_empleo_y_salarios_mensual_sector_1.csv`  
+**Archivo en repo:** `departamento_series_empleo_y_salarios_mensual_sector_2.csv`  
 **URL original:** bloqueada por el gobierno (HTTP 403 desde bots)
 
 Tiene 7 sectores por departamento en puestos reales. La columna `Provincia` incluye filas para `40 MUNICIPIOS GBA` y `RESTO DE PBA` que se usan para los sectores de esas subregiones.
@@ -144,15 +144,15 @@ Busca con regex el link al archivo `trabajoregistrado_AAMM_estadisticas.xlsx`. S
 #### CSV departamental OEDE
 Hace un `HEAD` request a:
 ```
-https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_1.csv
+https://www.argentina.gob.ar/sites/default/files/departamento_series_empleo_y_salarios_mensual_sector_2.csv
 ```
 Si el `Last-Modified` cambió → manda un **mail de aviso** (no descarga automáticamente porque el gobierno bloquea el acceso desde bots).
 
 ### Triggers adicionales
 
 El workflow también se dispara automáticamente cuando se sube alguno de estos archivos al repo:
-- `departamento_series_empleo_y_salarios_mensual_sector_1.csv`
-- `departamento_serie_empleo_remuneraciones_3.xlsx`
+- `departamento_series_empleo_y_salarios_mensual_sector_2.csv`
+- `departamento_serie_empleo_remuneraciones_4.xlsx`
 - `provinciales_serie_empleo_trimestral_2dig_7.xlsx`
 
 ### Flujo completo
@@ -189,8 +189,8 @@ Los tres archivos OEDE se actualizan semestralmente. Cuando recibís el mail de 
    `https://www.argentina.gob.ar/trabajo/estadisticas/oede-estadisticas-provinciales`
 
 2. Subílos al repo **con el mismo nombre** que ya tienen:
-   - `departamento_series_empleo_y_salarios_mensual_sector_1.csv`
-   - `departamento_serie_empleo_remuneraciones_3.xlsx`
+   - `departamento_series_empleo_y_salarios_mensual_sector_2.csv`
+   - `departamento_serie_empleo_remuneraciones_4.xlsx`
    - `provinciales_serie_empleo_trimestral_2dig_7.xlsx`
 
 3. El workflow se dispara automáticamente y regenera `data.json` (la firma de OEDE incluye un hash de estos archivos, así que cualquier reemplazo fuerza la regeneración).
