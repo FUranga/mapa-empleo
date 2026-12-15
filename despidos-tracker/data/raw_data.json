@@ -1,5 +1,37 @@
 [
   {
+    "id": "8ffd59ac04d48173",
+    "title": "Despidieron a empleado de un dispensario de medicamentos en Bogotá tras pelea con un adulto mayor",
+    "medio": "Infobae",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "despidos",
+    "snippet": "La entidad abrió una indagación interna después de la difusión de videos y aseguró que aplicó sus protocolos para esclarecer lo ocurrido antes de tomar decisiones sobre el integrante de la operación",
+    "url": "https://www.infobae.com/colombia/2026/12/15/despidieron-a-empleado-de-un-dispensario-de-medicamentos-en-bogota-tras-pelea-con-un-adulto-mayor/",
+    "date": "2026-12-15T14:35:04+00:00",
+    "scraped_at": "2026-12-15T14:50:10.284459+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "961336811281567a",
+    "title": "ADIÓS A EFECTIVO SÍ: la histórica financiera perdió más de $30.000 millones y qué pasará con sus clientes",
+    "medio": "El Economista",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": "Finanzas",
+    "topic": "cierres",
+    "snippet": "La compañía del dueño de Galeno registró un patrimonio neto negativo de más de $9.700 millones y dejó de cumplir con los requisitos de la CNV. El salto de la morosidad, el cierre de sucursales y el destino de los clientes que todavía tienen préstamos y tarjetas.",
+    "url": "https://eleconomista.com.ar/economia/adios-efectivo-si-historica-financiera-perdio-mas-30000-millones-pasara-sus-clientes-n100481",
+    "date": "2026-12-15T10:45:00+00:00",
+    "scraped_at": "2026-12-15T14:50:21.421739+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "98b91195eb98c89a",
     "title": "La ruptura con dos grandes marcas tackleó a la empresa de un ex Puma “estrella”",
     "medio": "El Cronista",
