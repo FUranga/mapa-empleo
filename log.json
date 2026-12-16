@@ -8,6 +8,7 @@
   "oede_last_update": "2026-12-16",
   "last_check": "2026-12-16",
   "prov_signature": "Thu, 24 Sep 2026 16:12:04 GMT",
-  "prov_last_detected": "2026-09-25",
-  "prov_needs_manual_update": false
+  "prov_last_detected": "2026-12-16",
+  "prov_needs_manual_update": true,
+  "prov_renamed_to": "provinciales_serie_empleo_trimestral_2dig_8.xlsx"
 }
