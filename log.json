@@ -1,12 +1,12 @@
 {
-  "srt_signature": "Tue, 03 Nov 2026 13:43:03 GMT|Tue, 03 Nov 2026 13:43:04 GMT",
-  "srt_last_update": "2026-12-15",
+  "srt_signature": "Tue, 15 Dec 2026 12:35:58 GMT|Tue, 15 Dec 2026 12:35:59 GMT",
+  "srt_last_update": "2026-12-16",
   "dept_signature": "Fri, 13 Nov 2026 16:48:41 GMT",
   "dept_last_detected": "2026-08-22",
   "dept_needs_manual_update": false,
-  "oede_signature": "https://www.argentina.gob.ar/sites/default/files/trabajoregistrado_2608_estadisticas.xlsx|9c9c890b3cef|cf3c4034f431|1e74476a443b",
-  "oede_last_update": "2026-12-08",
-  "last_check": "2026-12-15",
+  "oede_signature": "https://www.argentina.gob.ar/sites/default/files/trabajoregistrado_2609_estadisticas.xlsx|9c9c890b3cef|cf3c4034f431|1e74476a443b",
+  "oede_last_update": "2026-12-16",
+  "last_check": "2026-12-16",
   "prov_signature": "Thu, 24 Sep 2026 16:12:04 GMT",
   "prov_last_detected": "2026-09-25",
   "prov_needs_manual_update": false
