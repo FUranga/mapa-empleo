@@ -1,5 +1,37 @@
 [
   {
+    "id": "d05d51c5dcb0c8d1",
+    "title": "Les dieron la caja navideña y los despidieron: 15 trabajadores del Casino Central de Mar del Plata quedaron en la calle a días del inicio de la temporada",
+    "medio": "Conclusion",
+    "lugar": "Buenos Aires",
+    "provincia": "Buenos Aires",
+    "departamento": null,
+    "sector": "Entretenimiento",
+    "topic": "despidos",
+    "snippet": "Los empleados fueron notificados de sus cesantías cuando llegaron a sus puestos de trabajo, en vísperas de las Fiestas y del comienzo de la temporada de verano. Desde el sector sindical sospechan que los despidos podrían ser una represalia por la reciente sanción de la Ley de Lud",
+    "url": "https://www.conclusion.com.ar/gremiales/les-dieron-la-caja-navidena-y-los-despidieron-15-trabajadores-del-casino-central-de-mar-del-plata-quedaron-en-la-calle-a-dias-del-inicio-de-la-temporada/12/2026/",
+    "date": "2026-12-17T00:02:38+00:00",
+    "scraped_at": "2026-12-17T01:09:50.696614+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "a272217b48cc39b1",
+    "title": "El mal momento de Mayweather: lo quieren llevar a la quiebra por deudas millonarias",
+    "medio": "La Gaceta",
+    "lugar": "Tucuman",
+    "provincia": "Tucuman",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Un grupo de acreedores le reclama más de U$S 15 millones ante un tribunal de Nevada. Ganó más de U$S 1.200 millones en su carrera.",
+    "url": "https://www.lagaceta.com.ar/nota/1167292/deportes/mal-momento-mayweather-lo-quieren-llevar-quiebra-deudas-millonarias.html",
+    "date": "2026-12-16T16:29:00+00:00",
+    "scraped_at": "2026-12-17T01:09:55.498703+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "96391f4225652d19",
     "title": "No habrá bancos: La Bancaria adhirió al paro nacional de la CGT del 21 de diciembre con un cese de actividades en las últimas cuatro horas de la jornada",
     "medio": "InfoGremiales",
