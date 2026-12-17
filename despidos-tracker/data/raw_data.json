@@ -1,5 +1,37 @@
 [
   {
+    "id": "0f36464c126e6084",
+    "title": "Paro de la CGT: cuándo es, qué servicios habrá y cuáles no",
+    "medio": "El Ciudadano",
+    "lugar": "Santa Fe",
+    "provincia": "Santa Fe",
+    "departamento": "Rosario",
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "La central obrera encabezará un cese de actividades en distintos rubros durante cuatro horas en el comienzo de la penúltima semana del año La entrada Paro de la CGT: cuándo es, qué servicios habrá y cuáles no se publicó primero en El Ciudadano .",
+    "url": "https://elciudadanoweb.com/paro-de-la-cgt-cuando-es-que-servicios-habra-y-cuales-no/",
+    "date": "2026-12-17T13:51:12+00:00",
+    "scraped_at": "2026-12-17T16:20:44.545576+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "75a5d76ba49ad8db",
+    "title": "De la quiebra familiar a levantar US$ 500.000: la startup argentina que usa Inteligencia Artificial para que las empresas no se queden sin caja",
+    "medio": "Forbes Argentina",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMUtzUE1HMVRqaU1rUVlzRDZiaGZqUXBFMUo3M0NfWmtvTHJfdk15Zjl6aUMtUG9obmktWWY0eExQYkNTS2poWXg3OUhKZlducHo3cmhEcEF3ek5PN3RSZHVPNzFWQjV5YkstVExsd3dHUnpOS0tqeDg1ckpIOG9mWUw0dHR1QUNJbDVObmhXcmFYSUk3QlVsWTZIUTBEVHdQQWFmTWU4SU4wbG9qaGFNUlhvZ25SR25yTHB5VzF2dmwtSk1YeFU4emJxOEZvczJ1eUcxT1JXa1ZYbnpfcXlGYmdTc3B0T2JMS1HSAe8BQVVfeXFMTTVic3BXSTZSYVlVLWxpRk9uMUNLZ191Yy0ycHl6MWpzYTBKaURuUU9uYVFiOF9uRS1JQWJQbE1sZ3lxZUxJV2h6RWZmVXBKMXpDeVJGUkRZV1I5V2hxdURwOVZIXzQzaWZTeWd1U2N4alhFY0pWakVwR0RUcWFwandQZWVuZDBUVFRqc3NpQmRhM3BtQmNVZjBQeW1WTkVOSG1IZEV4bWpCcXpQa0xpSEQySmU0Z2gxOHl2V2J6TEd1cVJxRUpYZzF4NUtSekJUSS00LUx5ZUI1U1JyeDMyMFRmMUJfQmx6VS1ySTN1Qnc?oc=5",
+    "date": "2026-12-17T10:29:00+00:00",
+    "scraped_at": "2026-12-17T16:20:56.378794+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "d05d51c5dcb0c8d1",
     "title": "Les dieron la caja navideña y los despidieron: 15 trabajadores del Casino Central de Mar del Plata quedaron en la calle a días del inicio de la temporada",
     "medio": "Conclusion",
@@ -32,6 +64,22 @@
     "status_at": null
   },
   {
+    "id": "f90c325dc08b3562",
+    "title": "A días de las Fiestas y de la temporada, despiden a 15 trabajadores del Casino Central de Mar del Plata",
+    "medio": "0223.com.ar",
+    "lugar": "Buenos Aires",
+    "provincia": "Buenos Aires",
+    "departamento": null,
+    "sector": "Entretenimiento",
+    "topic": "despidos",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRGlfSjVMOGVSWDlKUDljNjA0TDQ4cHpoWGdraFQ0TDhpVGxqQXhEcnpFNmpYYVd5UU1uS3ZtUUFDQVhmQ3V6OUZjRTVadzZJNWZhVEdvT0hCcEdFWVRYc2lqWTY3LXJENHFvcTJRanEtcko3NFhmNEpfLWJ0TTVLTDRsbG4tSFBpSzI3NmUyWFN1THNrYnlxZW9RSm95SzBERl9jR25SMjh0U3RlV0tGZGNJZmZKWkRhU0NJZkVhVjczMTJwdllSU1N6Q1BSUDF0TUpEbEtOc2VWeUEwRFRKY3Fxa2U?oc=5",
+    "date": "2026-12-16T15:58:36+00:00",
+    "scraped_at": "2026-12-17T16:20:54.253192+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "96391f4225652d19",
     "title": "No habrá bancos: La Bancaria adhirió al paro nacional de la CGT del 21 de diciembre con un cese de actividades en las últimas cuatro horas de la jornada",
     "medio": "InfoGremiales",
@@ -44,6 +92,22 @@
     "url": "https://www.infogremiales.com.ar/no-habra-bancos-la-bancaria-adhirio-al-paro-nacional-de-la-cgt-del-21-de-diciembre-con-un-cese-de-actividades-en-las-ultimas-cuatro-horas-de-la-jornada/",
     "date": "2026-12-16T14:50:50+00:00",
     "scraped_at": "2026-12-16T19:49:07.204438+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "07adcc6442ec4b8e",
+    "title": "Tres acreedores demandan quiebra involuntaria de Floyd Mayweather por deudas millonarias",
+    "medio": "Cadena 3 Argentina",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTVlXT0drZDBRWDA4dnBONmViYVRYZnRhdWZSQ1ltYWtza0FRXzc5ZXUzLWxVUEpreHJsekxJRDJoVHFRMVhkTFZtdDViT0lzNXJUVDJvMzNfd2ZiWHBxX0xOaWdZTktmNi1zV3BObUVfMGVPYjZ4UGdrQ0NOVldWNGZ5Uk10RUJxLVZ3MTNLVWJhdjhYYTdBcGRmb2RUSXhKV1FrRC1vdDh0RGV2cktPVmJSWHFjaWcwR0ZWRXgtN0JQNEF2VGhhQS10RzVNNWtFUGfSAdcBQVVfeXFMTlVDaFhTTFYwbHZ3U1UzYU5lamR2ZzZNelUtTU13ZkotbXVaWm9CMTh1X2pEYm1kRGhweXg3U0UxbDFZS1loV1F6OVZyWURieE0zTC1EbktGOU0wYjlKVDRkUEs0TXU1Rzh2MGtZcnYwQnhQbVNMR2lNUjIzUWdMSENna2wxTVpGZ1d6SWVUcTdlNFZyQjU0LXo0N1o0dUtqbWtjc2xxc2IyQXJvVmUyWUNiNmZDS0JNVmVFMDJjRG85eURZNXJrb3FtOUNGdHEtZlQwa2RRNTA?oc=5",
+    "date": "2026-12-16T14:31:35+00:00",
+    "scraped_at": "2026-12-17T16:20:56.380694+00:00",
     "status": "pendiente",
     "status_at": null
   },
