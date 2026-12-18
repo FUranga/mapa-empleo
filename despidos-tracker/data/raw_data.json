@@ -1,5 +1,37 @@
 [
   {
+    "id": "7ce8bbf6d8b368a4",
+    "title": "Problemas de “Montes”: Dos importantes bodegas de Mendoza y San Juan solicitaron el concurso preventivo y encienden alertas en el sector",
+    "medio": "Bichos de Campo",
+    "lugar": "Mendoza",
+    "provincia": "Mendoza",
+    "departamento": null,
+    "sector": "Agro",
+    "topic": "cierres",
+    "snippet": "En la industria vitivinícola hay sangría, y no de bebida frutal, sino de empresas históricas que hoy sucumben ante la crisis de un sector donde no sólo se consume y produce menos, sino que además se hace más difícil afrontar los altos costos. La serie de casos de firmas complicad",
+    "url": "https://bichosdecampo.com/problemas-de-montes-dos-importantes-bodegas-de-mendoza-y-san-juan-solicitaron-el-concurso-preventivo-y-encienden-alertas-en-el-sector/",
+    "date": "2026-12-18T15:04:31+00:00",
+    "scraped_at": "2026-12-18T16:06:08.597544+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "37c4bae6db28f1d3",
+    "title": "En rechazo a las políticas económicas del Gobierno y la reforma laboral, los gremios del espectáculo público se suman al paro convocado por la CGT para el próximo lunes",
+    "medio": "InfoGremiales",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "La Confederación Argentina de Trabajadores del Espectáculo Público y Afines (CATE) confirmó su adhesión al cese de actividades de la central obrera en rechazo a las políticas económicas y la reforma laboral. La Confederación Argentina de Trabajadores del Espectáculo Público y Afi",
+    "url": "https://www.infogremiales.com.ar/en-rechazo-a-las-politicas-economicas-del-gobierno-y-la-reforma-laboral-los-gremios-del-espectaculo-publico-se-suman-al-paro-convocado-por-la-cgt-para-el-proximo-lunes/",
+    "date": "2026-12-18T03:21:56+00:00",
+    "scraped_at": "2026-12-18T16:06:10.584541+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "234c09acaadd561f",
     "title": "También se suman al paro del 21 los trabajadores de la industria del gas natural de todo el país",
     "medio": "InfoGremiales",
