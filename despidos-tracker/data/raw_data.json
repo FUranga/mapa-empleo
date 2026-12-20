@@ -1,5 +1,37 @@
 [
   {
+    "id": "e1693fae4bc617dd",
+    "title": "El último adiós a Luis Landriscina: familiares, amigos y admiradores despiden al humorista",
+    "medio": "El Tribuno (Salta)",
+    "lugar": "Salta",
+    "provincia": "Salta",
+    "departamento": null,
+    "sector": null,
+    "topic": "despidos",
+    "snippet": "El velatorio del reconocido artista chaqueño comenzó este domingo en la sede del Automóvil Club Argentino, en el barrio porteño de Palermo. La ceremonia se extenderá hasta las 17. Entre muestras de afecto y emotivos recuerdos, sus allegados destacaron su humildad, su talento y su",
+    "url": "https://www.eltribuno.com/espectaculos/2026-12-20-11-57-0-el-ultimo-adios-a-luis-landriscina-familiares-amigos-y-admiradores-despiden-al-humorista",
+    "date": "2026-12-20T14:57:00+00:00",
+    "scraped_at": "2026-12-20T15:35:27.846463+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "3de9582530049a62",
+    "title": "La Ciudad intimó a los gremios de transporte para que cumplan con un servicio mínimo durante el cese de tareas de la CGT",
+    "medio": "Clarin",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Es para este lunes 21, cuando la CGT convocó a un cese de actividades por 4 horas. El Gobierno pidió que trenes, colectivos y subtes brinden un servicio mínimo del 50% En tanto, exigió que la recolección de residuos se cumpla al 75%.",
+    "url": "https://www.clarin.com/politica/ciudad-intimo-gremios-transporte-cumplan-servicio-minimo-cese-tareas-cgt_0_XOs7gp6vXo.html",
+    "date": "2026-12-20T14:55:14+00:00",
+    "scraped_at": "2026-12-20T15:35:09.490978+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "847b466afab33a89",
     "title": "“Vamos al matadero”: el recuerdo íntimo de Chiche Duhalde a 25 años de 2001 y su alerta sobre el rumbo actual",
     "medio": "Perfil",
