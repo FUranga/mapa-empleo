@@ -1,5 +1,21 @@
 [
   {
+    "id": "7f3d58a08353da75",
+    "title": "La desocupación en CABA llegó al 6,8% y alcanzó a 119.000 personas en el tercer trimestre",
+    "medio": "Perfil",
+    "lugar": "CABA",
+    "provincia": "CABA",
+    "departamento": null,
+    "sector": null,
+    "topic": "despidos",
+    "snippet": "El indicador se mantuvo sin cambios estadísticamente significativos respecto del mismo período de 2025. Sin embargo, la cantidad de personas sin trabajo pasó de 110.500 a 119.000. La desocupación afectó más a las mujeres y tuvo su mayor incidencia en la zona sur de la Ciudad. Lee",
+    "url": "https://www.perfil.com/economia/la-desocupacion-en-caba-llego-al-68-y-alcanzo-a-119.000-personas-en-el-tercer-trimestre-aqZ5M2H1yQm3",
+    "date": "2026-12-22T22:49:56+00:00",
+    "scraped_at": "2026-12-22T23:59:15.536848+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "3a102435d1cb34f3",
     "title": "Ya podés votar por los premios Bichos 2026: Por la “Mayor tristeza” del año compiten Armando Zavala, la quiebra de Sancor y que Bichos de Campo no haya logrado zafar de la maldita grieta",
     "medio": "Bichos de Campo",
@@ -28,6 +44,22 @@
     "url": "https://elciudadanoweb.com/el-gobierno-nacional-dicto-la-conciliacion-obligatoria-y-habra-vuelos-durante-las-fiestas/",
     "date": "2026-12-22T16:25:36+00:00",
     "scraped_at": "2026-12-22T17:26:21.504240+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "a1e769dc31b97d13",
+    "title": "Se agrava la cadena de pagos: los cheques rechazados aumentaron 87% y más de 50.000 empresas registran atrasos",
+    "medio": "El Economista",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": "Finanzas",
+    "topic": "cierres",
+    "snippet": "Un informe de Fidelitas advirtió sobre el deterioro del riesgo crediticio y las dificultades financieras del sector privado. La construcción encabeza el ranking de morosidad, en un escenario de recuperación económica desigual.",
+    "url": "https://eleconomista.com.ar/economia/se-agrava-cadena-pagos-cheques-rechazados-aumentaron-87-mas-50000-empresas-registran-atrasos-n100744",
+    "date": "2026-12-22T15:44:00+00:00",
+    "scraped_at": "2026-12-22T23:59:19.661832+00:00",
     "status": "pendiente",
     "status_at": null
   },
