@@ -1,5 +1,37 @@
 [
   {
+    "id": "3dd5081f89c2939a",
+    "title": "A horas de Navidad, la textil Yersiplast comunicó su cierre, despidió a sus últimos 40 empleados y busca pagar el 50% de las indemnizaciones",
+    "medio": "InfoGremiales",
+    "lugar": "Buenos Aires",
+    "provincia": "Buenos Aires",
+    "departamento": null,
+    "sector": "Textil",
+    "topic": "despidos",
+    "snippet": "La textil Yersiplast comunicó su cierre en el Parque Industrial de Pilar. Adujo caída en las ventas. El gremio rechazó que se pague el 50% de las indemnizaciones a sus 40 empleados. Otra empresa del Parque Industrial de Pilar cerró sus puertas y alrededor de 40 personas se quedar",
+    "url": "https://www.infogremiales.com.ar/a-horas-de-navidad-la-textil-yersiplast-comunico-su-cierre-despidio-a-sus-ultimos-40-empleados-y-busca-pagar-el-50-de-las-indemnizaciones/",
+    "date": "2026-12-23T17:58:26+00:00",
+    "scraped_at": "2026-12-23T23:53:16.480657+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "95611748ac476dec",
+    "title": "Una reconocida cadena de cafeterías “cool” probó un nuevo modelo de negocios pero las cuentas no dan y el futuro es incierto",
+    "medio": "El Cronista",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": "Gastronomía",
+    "topic": "cierres",
+    "snippet": "Convocó a una asamblea de accionistas para el 6 de enero de 2027. Al igual que recientes casos del rubro, como la quiebra de Pandanés y la crisis de Le Blé, arrastra problemas de ingresos y de liquidez desde el año pasado",
+    "url": "https://www.cronista.com/negocios/una-reconocida-cadena-de-cafeterias-cool-probo-un-nuevo-modelo-de-negocios-pero-las-cuentas-siguen-sin-cerrar/",
+    "date": "2026-12-23T17:56:52+00:00",
+    "scraped_at": "2026-12-23T23:53:09.794723+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "7f3d58a08353da75",
     "title": "La desocupación en CABA llegó al 6,8% y alcanzó a 119.000 personas en el tercer trimestre",
     "medio": "Perfil",
