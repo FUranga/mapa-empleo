@@ -1,5 +1,37 @@
 [
   {
+    "id": "41e6b3d74ecb111c",
+    "title": "Cerró una empresa textil que abastecía a reconocidas marcas y despidió a todos sus empleados",
+    "medio": "Clarin",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": "Textil",
+    "topic": "despidos",
+    "snippet": "La mayoría de los operarios que se quedaron sin trabajo cuentan con más de 20 años de antigüedad en la fábrica. ﻿Desde la Asociación Obrera Textil señalaron que la firma venía en caída libre y atribuyeron el cierre a la crisis del sector y a la apertura de importaciones.",
+    "url": "https://www.clarin.com/economia/cerro-empresa-textil-abastecia-reconocidas-marcas-despidio-empleados_0_qtmvhJPAX6.html",
+    "date": "2026-12-24T21:28:09+00:00",
+    "scraped_at": "2026-12-24T23:48:47.652728+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "e67440cf96566269",
+    "title": "Quiebra de SanCor CUL – continúa el proceso liquidatorio: La Justicia acaba de confirmar la continuidad de las actuaciones a cargo del juez de Primera Instancia Dr Marcelo Gelsich",
+    "medio": "InfoGremiales",
+    "lugar": "CABA",
+    "provincia": "CABA",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "La Cámara de Apelación en lo Civil, Comercial y Laboral -Sala II- de Rafaela, a través del pronunciamiento de fecha 23/12/2026, rechazó el pedido de exclusión realizado por la firma FIDULAC SA., ordenando la continuidad de la liquidación a cargo del Sr Juez de Primera Instancia D",
+    "url": "https://www.infogremiales.com.ar/quiebra-de-sancor-cul-continua-el-proceso-liquidatorio-la-justicia-acaba-de-confirmar-la-continuidad-de-las-actuaciones-a-cargo-del-juez-de-primera-instancia-dr-marcelo-gelsich/",
+    "date": "2026-12-24T18:57:26+00:00",
+    "scraped_at": "2026-12-24T23:48:59.650390+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "8c0120de36e402d0",
     "title": "Decenas de despidos en dos emblemáticas bodegas de Mendoza: el gremio cuestiona las cesantías y advierte por la crisis vitivinícola",
     "medio": "Conclusion",
