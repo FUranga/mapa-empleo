@@ -1,5 +1,21 @@
 [
   {
+    "id": "40f8d2947e3b0d5a",
+    "title": "Córdoba en alerta por aumento de los cheques sin fondos: se prenden las alarmas enla cadena de pagos",
+    "medio": "Perfil",
+    "lugar": "Cordoba",
+    "provincia": "Cordoba",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "La provincia registró más de 25.300 cheques rechazados en noviembre, 6,39 por cada 1.000 habitantes contra 3,68 del promedio nacional. Fidelitas, la consultora que realiza el informe, advierte que no hay datos que permitan esperar una baja rápida de la morosidad. Leer más",
+    "url": "https://www.perfil.com/cordoba/cordoba-en-alerta-por-aumento-de-los-cheques-sin-fondos-se-prenden-las-alarmas-en-la-cadena-de-pagos-avIzs1d5byFm",
+    "date": "2026-12-26T11:00:00+00:00",
+    "scraped_at": "2026-12-26T16:03:36.271142+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "4b6039023fee8da6",
     "title": "Quiebra de SanCor: la Justicia rechazó un pedido de recusación del juez y destrabó el proceso para la venta",
     "medio": "Perfil",
