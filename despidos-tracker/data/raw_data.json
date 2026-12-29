@@ -1,5 +1,37 @@
 [
   {
+    "id": "c5c35636af900e84",
+    "title": "Crisis láctea de Argentina: Quiebra de SanCor y cierre de Milkaut",
+    "medio": "Lmneuquen.com",
+    "lugar": "Neuquen",
+    "provincia": "Neuquen",
+    "departamento": null,
+    "sector": "Alimenticia",
+    "topic": "cierres",
+    "snippet": "",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGZvYXp3R25qQzVmc1hudWcyY1lhLW9kZkYxeHVyaUFtR2Z0MHBCc0Z2MEMtblhUVU1UakphNTVVdkNCYzF0V05jenhKa05GVXZVQkhJU2NPT0FVSVhyT1RobnozZlp3VlhDbGNqWmZjM01sZERBZ3BBM2kydWxydEhwV0VDX3lqaWJKNmxQNHN0Q2t4RTl0bG5JeEktODNFMDlz0gGoAUFVX3lxTE00alJhY2pQQng2b0NtOXZxUFJRX0wwbDNRbkxBM1lwOVp1SE94eUdkNlBRU2o2UWQxR3ZTbGFYQzR0R1NUcmlJcFJLNWo1YkpnZzNlUXF1ZTJsWjV0UTAtV0JvdWJWdGotSWxhcldNOVVRZXQ5NHpmbTBaQWZTVnV1WGQ2NjktOEV2ZkVtQUljZDBDbjRxV1hRME0xb01XTG5VdTc4VkdiLQ?oc=5",
+    "date": "2026-12-29T12:34:58+00:00",
+    "scraped_at": "2026-12-29T17:46:39.970156+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "06d475dcb004f50c",
+    "title": "Ponen un cepo al regreso de trabajadores del Estado que hayan acordado un retiro voluntario",
+    "medio": "Ambito Financiero",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "despidos",
+    "snippet": "La restricción alcanza a los convenios que se firmen desde ahora. También habrá controles para quienes cobraron una indemnización en los últimos 12 meses.",
+    "url": "https://www.ambito.com/politica/ponen-un-cepo-al-regreso-trabajadores-del-estado-que-hayan-acordado-un-retiro-voluntario-n6360507",
+    "date": "2026-12-29T12:31:00+00:00",
+    "scraped_at": "2026-12-29T17:46:07.382056+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "eb82a02ed6b43868",
     "title": "Floyd Mayweather ganó más de 1.000 millones de dólares durante su carrera y ahora cinco nuevos acreedores piden su quiebra",
     "medio": "Clarin",
