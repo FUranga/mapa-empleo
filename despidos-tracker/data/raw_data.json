@@ -1,5 +1,37 @@
 [
   {
+    "id": "663e0484f91d67d3",
+    "title": "Trabajadores de los aeropuertos de Rosario y Sauce Viejo realizarán este miércoles un cese de actividades",
+    "medio": "Conclusion",
+    "lugar": "Santa Fe",
+    "provincia": "Santa Fe",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Ante la falta de respuestas del Gobierno provincial a sus reclamos laborales, empleados de ambas terminales aéreas realizarán una jornada de protesta este miércoles 30 de diciembre. A las 10 se llevará a cabo una asamblea y una conferencia de prensa en el Aeropuerto Internacional",
+    "url": "https://www.conclusion.com.ar/gremiales/trabajadores-de-los-aeropuertos-de-rosario-y-sauce-viejo-realizaran-este-miercoles-un-cese-de-actividades/12/2026/",
+    "date": "2026-12-29T22:57:13+00:00",
+    "scraped_at": "2026-12-30T00:59:11.954693+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "a93f4027bbabe495",
+    "title": "La libertad es libre, pero no tanto: Un ente sanitario pretende dejar sin trabajo a los veterinarios que se ofrezcan para aplicar la vacuna antiaftosa en el mercado desregulado",
+    "medio": "Bichos de Campo",
+    "lugar": "Santa Fe",
+    "provincia": "Santa Fe",
+    "departamento": null,
+    "sector": "Agro",
+    "topic": "despidos",
+    "snippet": "Gran alboroto se armó este martes entre los veterinarios y productores ganaderos del norte de Santa Fe, cuando la Comisión de Sanidad Animal del Departamento General Obligado (Cosaco) avisó que aquellos profesionales que decidan aplicar la vacuna contra la fiebre aftosa en el mer",
+    "url": "https://bichosdecampo.com/la-libertad-es-libre-pero-no-tanto-un-ente-sanitario-pretende-dejar-sin-trabajo-a-los-veterinarios-que-se-ofrezcan-para-aplicar-la-vacuna-antiaftosa-en-el-mercado-desregulado/",
+    "date": "2026-12-29T22:35:06+00:00",
+    "scraped_at": "2026-12-30T00:58:57.404410+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "c5c35636af900e84",
     "title": "Crisis láctea de Argentina: Quiebra de SanCor y cierre de Milkaut",
     "medio": "Lmneuquen.com",
