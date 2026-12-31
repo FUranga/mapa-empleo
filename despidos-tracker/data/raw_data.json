@@ -1,5 +1,37 @@
 [
   {
+    "id": "afc810bdd96f6c50",
+    "title": "Año nuevo en Pauny: los trabajadores esperan cobrar la venta del segundo tractor mientras continúan la ocupación de la planta",
+    "medio": "InfoGremiales",
+    "lugar": "Cordoba",
+    "provincia": "Cordoba",
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Los 417 operarios de Pauny en Las Varillas ya percibieron $263.500 cada uno por el primer equipo ensamblado en la fábrica. La empresa no presentó nuevas propuestas y acumula más de tres meses de salarios impagos y 325 cheques rechazados por $2.449 millones. Ante la falta de soluc",
+    "url": "https://www.infogremiales.com.ar/ano-nuevo-en-pauny-los-trabajadores-esperan-cobrar-la-venta-del-segundo-tractor-mientras-continuan-la-ocupacion-de-la-planta/",
+    "date": "2026-12-30T20:43:29+00:00",
+    "scraped_at": "2026-12-31T00:42:11.885859+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
+    "id": "834ea31c586f5b70",
+    "title": "La Justicia frenó los despidos en IOSFA y ordenó reincorporar a los trabajadores cesanteados",
+    "medio": "Conclusion",
+    "lugar": "Santa Fe",
+    "provincia": "Santa Fe",
+    "departamento": null,
+    "sector": "Salud",
+    "topic": "despidos",
+    "snippet": "El juez federal Martín Bava hizo lugar a una medida cautelar presentada por ATE y dispuso suspender los recortes de personal contratado de la obra social de las Fuerzas Armadas. Además, ordenó reincorporar en un plazo de tres días a quienes ya habían sido despedidos, en las misma",
+    "url": "https://www.conclusion.com.ar/gremiales/la-justicia-freno-los-despidos-en-iosfa-y-ordeno-reincorporar-a-los-trabajadores-cesanteados/12/2026/",
+    "date": "2026-12-30T19:12:21+00:00",
+    "scraped_at": "2026-12-31T00:42:25.116845+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "5dce6ca5801c041a",
     "title": "Opinión | Milei quiebra una tradición diplomática histórica, por sus urgencias",
     "medio": "Radio Mitre",
