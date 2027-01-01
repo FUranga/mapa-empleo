@@ -1,5 +1,21 @@
 [
   {
+    "id": "00ecd264b942f152",
+    "title": "Con un cambio en la matriz productiva, 2027 se encamina hacia un nuevo récord de exportaciones",
+    "medio": "La Nacion",
+    "lugar": null,
+    "provincia": null,
+    "departamento": null,
+    "sector": null,
+    "topic": "cierres",
+    "snippet": "Las ventas externas en bienes y servicios podrían llegar a los US$134.000 millones; la expectativa se mantiene en torno a la importación de insumos para la producción, con bajo rendimiento en 2026",
+    "url": "https://www.lanacion.com.ar/economia/con-un-cambio-en-la-matriz-productiva-2027-se-encamina-hacia-un-nuevo-record-de-exportaciones-nid01012027/",
+    "date": "2027-01-01T16:04:12+00:00",
+    "scraped_at": "2027-01-01T17:58:07.147514+00:00",
+    "status": "pendiente",
+    "status_at": null
+  },
+  {
     "id": "e5bad029ee0b11fc",
     "title": "Argentina: el mapa de acreedores de Ecocarnes en concurso preventivo",
     "medio": "meatindustry.pro",
